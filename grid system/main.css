@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+.parent {
+      color: rgb(20, 19, 19);
+      font-size: 30px;
+      font-weight: 500;
+    display: grid;
+    height: 100vw;
+    grid-template-columns: 18% repeat(3 , 1fr);
+    grid-template-rows: 50px 1fr 1fr 100px ;
+   grid-template-areas:  "header header header header"
+                         "sidebar content content content"
+                         "sidebar content content content"
+                         "footer footer footer footer";
+   
+
+}
+
+
+.header {
+    background-color: blue;
+    grid-area: header;
+}
+.content {
+     background-color: green;
+      grid-area: content;
+}
+.footer {
+    background-color: black;
+      grid-area: footer;
+}
+
+  .main-box {
+   
+   grid-area: sidebar;
+}

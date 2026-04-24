@@ -1,0 +1,74 @@
+* {
+    box-sizing: border-box;
+     font-family: Arial, Helvetica, sans-serif;
+}
+.parent{
+    height: 100vw;
+    display: grid;
+    grid-template-columns: 200px repeat(4, 21fr);
+    grid-template-rows: 50px repeat(3, 1fr) 50px;
+    grid-template-areas: "header header header header header"
+                         "sidebar conteent conteent conteent conteent"
+                         "sidebar conteent conteent conteent conteent"
+                         "sidebar conteent conteent conteent conteent"
+                         "footer footer footer footer footer";
+     color: white;
+
+     
+} 
+.header {
+  grid-area: header;
+  background-color: black;
+ 
+}
+.sidebar {
+    grid-area: sidebar;
+     background-color: yellow;
+}
+.content{
+    grid-area: conteent;
+     background-color: green;
+}
+.footer {
+   grid-area: footer;
+    background-color: grey;
+}
+/* address-style */
+.alex-port-urls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font: 42px importent   ;
+    font-weight: 600;
+    height: 50px;
+}
+     /* table-style */
+        table {
+            width: 100%;
+            border: 2px sold #ccc ;
+            border-spacing: 2px;
+            background-color: #eee;
+        }
+        table thead td {
+            text-align: center;
+            background-color: #f44336;
+            color: white;
+            font-weight: bold;
+           
+        }
+        table td {
+            padding: 10px;
+            background-color: rgb(204, 201, 201);
+            border-spacing: 2px;
+            font-size: 20px;
+            color: black;
+
+        }
+        /* sidebar style */
+        .sidebar {
+        
+            color: black;
+            font-weight: 200 importent;
+            font: 23px  importent;
+        }
